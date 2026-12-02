@@ -1,0 +1,7 @@
+{
+  "name": "apa-unad",
+  "version": "1.0.0",
+  "description": "Genera trabajos académicos con normas APA 7 y la plantilla visual de la UNAD (.docx listo para entregar).",
+  "author": { "name": "Franklin Antonio Ramírez Herazo" },
+  "keywords": ["apa", "unad", "normas apa", "word", "docx", "trabajos academicos"]
+}
