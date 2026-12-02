@@ -1,0 +1,11 @@
+{
+  "name": "apa-unad",
+  "owner": { "name": "Franklin Antonio Ramírez Herazo" },
+  "plugins": [
+    {
+      "name": "apa-unad",
+      "source": "./",
+      "description": "Trabajos APA 7 con plantilla UNAD listos para entregar."
+    }
+  ]
+}
