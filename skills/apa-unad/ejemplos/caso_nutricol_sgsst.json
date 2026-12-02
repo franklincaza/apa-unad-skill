@@ -1,0 +1,493 @@
+{
+  "salida": "Caso5_Plan_Mejora_SG-SST_APA.docx",
+  "config": {
+    "fuente": "Times New Roman",
+    "bandas_unad": true,
+    "color_tablas": true,
+    "indice": false
+  },
+  "portada": {
+    "titulo": "Plan de Mejora del Sistema de Gestión de Seguridad y Salud en el Trabajo de Alimentos NutriCol S.A.S.",
+    "autores": [
+      "Franklin Antonio Ramírez Herazo"
+    ],
+    "escuela": "Escuela de Ciencias Básicas, Tecnología e Ingeniería (ECBTI)",
+    "universidad": "Universidad Nacional Abierta y a Distancia (UNAD)",
+    "programa": "Ingeniería Industrial",
+    "curso": "Seguridad y Salud en el Trabajo",
+    "curso_codigo": "203418671",
+    "grupo": "203418671A_2204",
+    "tutor": "Gerson Orlando García",
+    "fecha": "Diciembre de 2026"
+  },
+  "bloques": [
+    {
+      "h1": "Introducción"
+    },
+    {
+      "p": "La Seguridad y Salud en el Trabajo (SST) es un componente estratégico fundamental para las organizaciones, ya que contribuye a la protección de los trabajadores y a la sostenibilidad operativa de las empresas. Los Sistemas de Gestión de Seguridad y Salud en el Trabajo (SG-SST) tienen como propósito identificar peligros, valorar riesgos e implementar acciones preventivas y correctivas que permitan mejorar de manera continua las condiciones laborales de los trabajadores."
+    },
+    {
+      "p": "El presente documento analiza el caso de Alimentos NutriCol S.A.S., empresa colombiana dedicada a la producción y comercialización de alimentos procesados para consumo nacional e internacional, con aproximadamente 450 trabajadores distribuidos en las áreas administrativa, de producción, control de calidad, almacenamiento, mantenimiento, logística y distribución. Durante su revisión anual del SG-SST, la empresa identificó ocho situaciones susceptibles de mejora: incremento de molestias musculoesqueléticas asociadas a movimientos repetitivos y manipulación manual de cargas; presencia de accidentes por caídas al mismo nivel y golpes durante la manipulación de materiales; procedimientos de trabajo seguro desactualizados; inconsistencias en los registros de capacitación; deficiencias en señalización, orden y aseo; debilidades en el mantenimiento preventivo de equipos; falta de seguimiento efectivo a las acciones correctivas; y baja participación de los trabajadores, con desconocimiento de los resultados del SG-SST."
+    },
+    {
+      "p": "Según Vera Ávila et al. (2022), la medición del desempeño del SG-SST es fundamental para identificar brechas entre lo planeado y lo ejecutado, y para orientar las decisiones de mejora. De igual manera, Hernández et al. (2022) señalan que la cultura organizacional incide directamente en la cultura de seguridad, lo que implica que los hallazgos identificados en NutriCol tienen una dimensión técnica, cultural y comunicativa que debe atenderse de manera integral."
+    },
+    {
+      "p": "El presente trabajo diseña una propuesta básica de mejora para el SG-SST de Alimentos NutriCol S.A.S., que incorpora una matriz de priorización de necesidades, objetivos de mejora, acciones de intervención, responsables, indicadores de seguimiento y estrategias orientadas al fortalecimiento de la cultura preventiva."
+    },
+    {
+      "h1": "Objetivos"
+    },
+    {
+      "h2": "Objetivo general"
+    },
+    {
+      "p": "Diseñar una propuesta básica de mejora para el Sistema de Gestión de Seguridad y Salud en el Trabajo de Alimentos NutriCol S.A.S., a partir del análisis integral de los hallazgos identificados en la revisión anual, con el fin de fortalecer la gestión preventiva y contribuir al mejoramiento continuo de las condiciones laborales en la organización."
+    },
+    {
+      "h2": "Objetivos específicos"
+    },
+    {
+      "numerada": [
+        "Identificar y priorizar las ocho oportunidades de mejora del SG-SST de Alimentos NutriCol S.A.S., considerando su impacto organizacional y el nivel de riesgo asociado a cada situación encontrada.",
+        "Formular objetivos y acciones de intervención pertinentes para atender las necesidades identificadas en materia de riesgos biomecánicos, condiciones de seguridad, capacitación y seguimiento correctivo.",
+        "Establecer indicadores de seguimiento que permitan evaluar el avance y la efectividad de las acciones propuestas, alineados con los principios del ciclo PHVA.",
+        "Proponer estrategias para el fortalecimiento de la cultura preventiva y la participación activa de los trabajadores en la gestión de la seguridad y salud en el trabajo.",
+        "Presentar una propuesta técnicamente sustentada que sirva como insumo para la toma de decisiones de la dirección de Alimentos NutriCol S.A.S. en el siguiente periodo de gestión."
+      ]
+    },
+    {
+      "h1": "Respuestas a las preguntas orientadoras"
+    },
+    {
+      "h2": "Pregunta 1. ¿Cuáles son las principales oportunidades de mejora identificadas en el SG-SST de Alimentos NutriCol S.A.S. y qué impacto podrían tener sobre el desempeño organizacional?"
+    },
+    {
+      "p": "A partir del análisis del caso, se identifican ocho oportunidades de mejora en el SG-SST de Alimentos NutriCol S.A.S., cada una con potencial de impacto sobre la salud de los trabajadores, la operación y la sostenibilidad del sistema."
+    },
+    {
+      "p": "La primera oportunidad es el incremento de molestias musculoesqueléticas asociadas a movimientos repetitivos y manipulación manual de cargas. García-Rubiano et al. (2022) señalan que los factores de riesgo físicos no controlados generan enfermedades laborales que inciden en el ausentismo y la reducción de la productividad, deteriorando las condiciones de trabajo y el clima organizacional."
+    },
+    {
+      "p": "La segunda oportunidad es la persistencia de accidentes por caídas al mismo nivel y golpes durante la manipulación de materiales. Estos eventos reflejan deficiencias en las condiciones del entorno físico y en el cumplimiento de los procedimientos operativos, con impacto directo sobre la integridad de los trabajadores y sobre los indicadores de accidentalidad de la empresa."
+    },
+    {
+      "p": "La tercera oportunidad corresponde a las dificultades en la actualización de los procedimientos de trabajo seguro. Hernández et al. (2022) señalan que la cultura de seguridad depende en gran medida de la formación continua; los procedimientos desactualizados limitan la aplicación de las medidas preventivas definidas y comprometen la efectividad de los controles operacionales."
+    },
+    {
+      "p": "La cuarta oportunidad son las inconsistencias en los registros de capacitación. Vera Ávila et al. (2022) destacan que la trazabilidad documental es fundamental para verificar el cumplimiento de los requisitos del SG-SST; sin registros confiables, la empresa no puede demostrar que sus trabajadores recibieron la formación necesaria."
+    },
+    {
+      "p": "La quinta oportunidad corresponde a las deficiencias en señalización, orden y aseo. Estas condiciones, si no se atienden sistemáticamente, aumentan la probabilidad de accidentes y deterioran las condiciones generales de seguridad de las instalaciones de la empresa."
+    },
+    {
+      "p": "La sexta oportunidad son las debilidades en el mantenimiento preventivo de equipos. El mantenimiento no ejecutado según lo programado incrementa el riesgo de fallas técnicas que pueden generar condiciones peligrosas en las áreas de producción y almacenamiento."
+    },
+    {
+      "p": "La séptima oportunidad es la falta de seguimiento efectivo a las acciones correctivas. Vera Ávila et al. (2022) destacan que el seguimiento sistemático de las acciones es un componente esencial del mejoramiento continuo del SG-SST; sin este seguimiento, los hallazgos tienden a repetirse sin ser controlados de manera efectiva."
+    },
+    {
+      "p": "La octava oportunidad es la baja participación de los trabajadores y el desconocimiento de los resultados del SG-SST. Hernández et al. (2022) concluyen que la sostenibilidad del sistema depende del nivel de involucramiento de todos los actores de la organización; cuando los trabajadores no conocen ni participan en las decisiones del sistema, la cultura preventiva se debilita progresivamente."
+    },
+    {
+      "h2": "Pregunta 2. ¿Qué aspectos deberían priorizarse para fortalecer la gestión preventiva y promover condiciones de trabajo más seguras y saludables?"
+    },
+    {
+      "p": "La empresa debe establecer prioridades considerando la gravedad potencial de las consecuencias, la exposición de los trabajadores, los eventos reportados y los resultados de las inspecciones internas realizadas en la revisión anual."
+    },
+    {
+      "p": "En primer lugar, debe priorizarse la gestión de los riesgos biomecánicos, dada la tendencia creciente de las molestias musculoesqueléticas. Esto implica evaluar las condiciones ergonómicas, revisar los métodos de trabajo e implementar controles que reduzcan las exigencias físicas de las tareas (García-Rubiano et al., 2022)."
+    },
+    {
+      "p": "En segundo lugar, deben atenderse con urgencia las condiciones de seguridad relacionadas con caídas, golpes, señalización, orden, aseo y mantenimiento preventivo, ya que son situaciones directamente vinculadas con la accidentalidad persistente reportada en la empresa."
+    },
+    {
+      "p": "También es prioritario actualizar los procedimientos de trabajo seguro con participación de los líderes de proceso y acompañar su socialización con capacitación práctica. Igualmente, es urgente fortalecer el seguimiento a las acciones correctivas, estableciendo responsables, fechas y mecanismos de verificación que permitan comprobar su efectividad. Finalmente, la mejora de la comunicación y la participación de los trabajadores debe ser una prioridad transversal del sistema, pues sin el compromiso colectivo las demás acciones no podrán sostenerse en el tiempo (Hernández et al., 2022)."
+    },
+    {
+      "p": "Todas estas prioridades deben integrarse al ciclo PHVA (Planear, Hacer, Verificar y Actuar), garantizando un enfoque sistemático y orientado al mejoramiento continuo."
+    },
+    {
+      "h2": "Pregunta 3. ¿Qué objetivos de mejora podrían formularse para atender las necesidades identificadas en el caso?"
+    },
+    {
+      "p": "A partir del diagnóstico del caso, se proponen los siguientes objetivos de mejora:"
+    },
+    {
+      "p": "**Objetivo 1.** Reducir la exposición a los riesgos biomecánicos en los puestos de trabajo con mayor frecuencia de movimientos repetitivos y manipulación manual de cargas, mediante la implementación de intervenciones ergonómicas y controles operacionales, con metas que la organización deberá definir según su línea base de reportes de molestias."
+    },
+    {
+      "p": "**Objetivo 2.** Mejorar las condiciones de seguridad de las instalaciones mediante la implementación de un programa de señalización, orden, aseo y mantenimiento preventivo, buscando la reducción progresiva de los eventos de caídas y golpes reportados en la empresa."
+    },
+    {
+      "p": "**Objetivo 3.** Actualizar los procedimientos de trabajo seguro prioritarios y garantizar la capacitación y evaluación de los trabajadores expuestos, logrando que los documentos correspondan a las condiciones actuales de los procesos y que el personal conozca y aplique las medidas definidas."
+    },
+    {
+      "p": "**Objetivo 4.** Fortalecer el seguimiento a las acciones correctivas mediante una herramienta de control sistemático, logrando que las acciones derivadas de inspecciones y auditorías cuenten con responsable, fecha y evidencia de cierre de manera oportuna."
+    },
+    {
+      "p": "**Objetivo 5.** Incrementar la participación de los trabajadores en las actividades de promoción y prevención del SG-SST, fortaleciendo los canales de comunicación y los espacios de diálogo en materia de seguridad (Vera Ávila et al., 2022)."
+    },
+    {
+      "p": "**Objetivo 6.** Establecer un sistema de indicadores de seguimiento que permita evaluar periódicamente el avance de las acciones propuestas y tomar decisiones basadas en evidencia para el mejoramiento continuo del sistema."
+    },
+    {
+      "h2": "Pregunta 4. ¿Qué acciones de intervención considera pertinentes para mejorar la gestión de los riesgos laborales, el seguimiento a las acciones correctivas y la participación de los trabajadores?"
+    },
+    {
+      "p": "Para los riesgos biomecánicos, se propone realizar evaluaciones ergonómicas de los puestos con mayor exposición, incorporar ayudas mecánicas para la manipulación de cargas, establecer pausas activas y rotaciones que reduzcan la carga física de los trabajadores, y capacitar en manejo manual seguro de cargas."
+    },
+    {
+      "p": "Para las condiciones de seguridad, se recomienda implementar un programa sistemático de inspecciones, actualizar la señalización de zonas y vías de circulación, establecer rutinas de orden y aseo con responsabilidades claras por área, y ejecutar el mantenimiento preventivo de los equipos según un plan programado con recursos asignados."
+    },
+    {
+      "p": "En cuanto al seguimiento a las acciones correctivas, es pertinente implementar una herramienta de control que registre el hallazgo identificado, la causa probable, la acción propuesta, el responsable, la fecha de cumplimiento prevista y la evidencia de cierre. También se debe verificar periódicamente que las acciones implementadas hayan controlado las causas de los hallazgos."
+    },
+    {
+      "p": "Para actualizar los procedimientos de trabajo seguro, se propone conformar un equipo técnico con participación de los líderes de proceso, revisar y actualizar los documentos según los cambios en los procesos productivos, y socializarlos mediante talleres prácticos con evaluación de comprensión."
+    },
+    {
+      "p": "Para fortalecer la participación de los trabajadores, se recomienda desarrollar reuniones periódicas de seguridad, campañas preventivas, espacios de reporte de condiciones inseguras y actividades coordinadas con el COPASST. Según García-Rubiano et al. (2022), la participación activa de los trabajadores en la gestión de los riesgos laborales es un factor determinante para la efectividad de los programas preventivos y el bienestar organizacional."
+    },
+    {
+      "h2": "Pregunta 5. ¿Qué indicadores podrían utilizarse para realizar seguimiento a las acciones propuestas?"
+    },
+    {
+      "p": "Vera Ávila et al. (2022) señalan que los indicadores del SG-SST deben ser pertinentes, medibles y estar alineados con los objetivos del sistema. Los autores proponen clasificarlos en indicadores de estructura, proceso y resultado, dependiendo del aspecto que buscan medir."
+    },
+    {
+      "p": "**Indicadores de estructura.** Porcentaje de puestos de trabajo evaluados ergonómicamente; porcentaje de procedimientos de trabajo seguro actualizados; porcentaje de trabajadores capacitados y evaluados en los temas definidos."
+    },
+    {
+      "p": "**Indicadores de proceso.** Porcentaje de inspecciones de seguridad ejecutadas según el programa establecido; porcentaje de cumplimiento del plan de mantenimiento preventivo; porcentaje de acciones correctivas con responsable, fecha y estado de ejecución registrados; frecuencia de realización de reuniones del COPASST."
+    },
+    {
+      "p": "**Indicadores de resultado.** Frecuencia de accidentalidad laboral (calculada sobre horas-hombre trabajadas); tasa de incidencia de reportes de molestias musculoesqueléticas; porcentaje de acciones correctivas cerradas oportunamente; porcentaje de participación de los trabajadores en actividades preventivas."
+    },
+    {
+      "p": "Es importante que cada indicador cuente con una fórmula de cálculo, una meta definida según la línea base de la empresa, una periodicidad de medición y un responsable claramente asignado. Los resultados deben analizarse periódicamente para identificar desviaciones y formular nuevas acciones de mejora (Vera Ávila et al., 2022)."
+    },
+    {
+      "h2": "Pregunta 6. ¿De qué manera las estrategias orientadas al fortalecimiento de la cultura preventiva pueden contribuir a la sostenibilidad del SG-SST?"
+    },
+    {
+      "p": "Hernández et al. (2022) plantean que la cultura de seguridad es el conjunto de valores, actitudes, competencias y patrones de comportamiento que determinan el compromiso de los individuos y la organización con la gestión de la SST. Una cultura preventiva sólida constituye el soporte sobre el cual se sostienen las demás acciones del sistema, garantizando que los procedimientos y las medidas de control se apliquen de manera coherente y consistente en el tiempo."
+    },
+    {
+      "p": "En el caso de Alimentos NutriCol S.A.S., la baja participación de los trabajadores y el desconocimiento de los resultados del sistema evidencian la necesidad urgente de mejorar la comunicación, el liderazgo y el compromiso colectivo. Para ello, es necesario implementar estrategias que transformen la percepción de la seguridad: de una obligación a un valor organizacional genuino."
+    },
+    {
+      "p": "Las estrategias deben incluir campañas de sensibilización, programas de formación continua, espacios de participación donde los trabajadores puedan expresar sus inquietudes y mecanismos de reconocimiento de conductas seguras. Es fundamental fortalecer el liderazgo visible de los jefes y supervisores en SST, ya que sus comportamientos modelan la actitud de los trabajadores frente a la seguridad (Hernández et al., 2022)."
+    },
+    {
+      "p": "Una cultura preventiva consolidada contribuye a la sostenibilidad del SG-SST porque favorece el cumplimiento espontáneo de los procedimientos, la identificación temprana de peligros, el aprendizaje a partir de los incidentes y la participación activa en las acciones de mejora. Adicionalmente, reduce los costos asociados con accidentes y enfermedades laborales, mejora el clima organizacional y fortalece el sentido de pertenencia de los trabajadores con la empresa (García-Rubiano et al., 2022)."
+    },
+    {
+      "h1": "Matriz de priorización de necesidades de mejora"
+    },
+    {
+      "p": "La Tabla 1 presenta las ocho oportunidades de mejora identificadas en el SG-SST de Alimentos NutriCol S.A.S., priorizadas según su impacto organizacional, el nivel de exposición y la urgencia de intervención. Para cada situación se indica el impacto esperado, el nivel de prioridad y la justificación técnica que sustenta la decisión (García-Rubiano et al., 2022; Hernández et al., 2022; Vera Ávila et al., 2022)."
+    },
+    {
+      "tabla": {
+        "columnas": [
+          "Situación encontrada",
+          "Impacto sobre la organización",
+          "Nivel de prioridad",
+          "Justificación técnica"
+        ],
+        "filas": [
+          [
+            "Incremento de molestias musculoesqueléticas por movimientos repetitivos y manipulación de cargas",
+            "Enfermedades laborales, ausentismo y disminución de la productividad",
+            "Alta",
+            "Existe exposición a factores de riesgo biomecánico que requiere evaluación ergonómica y controles operacionales. Según García-Rubiano et al. (2022), los riesgos físicos no gestionados deterioran la salud y el desempeño organizacional."
+          ],
+          [
+            "Caídas al mismo nivel y golpes por manipulación de materiales",
+            "Lesiones, incapacidades e interrupciones operativas",
+            "Alta",
+            "Son eventos que continúan presentándose y requieren controles inmediatos en el entorno físico. Las condiciones locativas deben mantenerse bajo control mediante inspecciones y correctivos oportunos."
+          ],
+          [
+            "Procedimientos de trabajo seguro desactualizados",
+            "Errores operativos, exposición a peligros y dificultad para verificar el cumplimiento",
+            "Media-Alta",
+            "Según Hernández et al. (2022), la cultura de seguridad depende de la formación continua. Los procedimientos deben corresponder a las condiciones actuales de los procesos."
+          ],
+          [
+            "Inconsistencias en los registros de capacitación",
+            "Dificultad para verificar las competencias del personal y demostrar el cumplimiento del sistema",
+            "Media-Alta",
+            "Según Vera Ávila et al. (2022), la trazabilidad documental es base para la toma de decisiones. Los registros de capacitación son evidencia del cumplimiento y fundamento del seguimiento al personal."
+          ],
+          [
+            "Deficiencias en señalización, orden y aseo",
+            "Incremento de accidentes y condiciones inseguras en las instalaciones",
+            "Alta",
+            "Factores directamente relacionados con la accidentalidad persistente por caídas y golpes reportada en la empresa. Deben atenderse de manera inmediata y sostenida."
+          ],
+          [
+            "Debilidades en el mantenimiento preventivo de equipos",
+            "Fallas de equipos, condiciones peligrosas y afectación de la producción",
+            "Alta",
+            "El mantenimiento preventivo es un control necesario para evitar condiciones de riesgo mecánico en las áreas de producción y almacenamiento de la empresa."
+          ],
+          [
+            "Falta de seguimiento efectivo a las acciones correctivas",
+            "Repetición de hallazgos y pérdida de efectividad del ciclo de mejora continua",
+            "Alta",
+            "Según Vera Ávila et al. (2022), el seguimiento sistemático es fundamental para el mejoramiento continuo del SG-SST. Las acciones deben tener responsable, plazo y verificación de eficacia."
+          ],
+          [
+            "Baja participación y desconocimiento de los resultados del SG-SST",
+            "Debilitamiento de la cultura preventiva y del autocuidado en la organización",
+            "Media-Alta",
+            "Según Hernández et al. (2022), la cultura de seguridad depende del involucramiento de todos los actores de la organización. Sin participación, el sistema pierde legitimidad y sostenibilidad."
+          ]
+        ],
+        "anchos": [
+          2200,
+          2160,
+          1200,
+          3800
+        ],
+        "semaforo": 2,
+        "centrar": [
+          2
+        ],
+        "titulo": "Matriz de priorización de necesidades de mejora para el SG-SST de Alimentos NutriCol S.A.S.",
+        "nota": "Elaboración propia con base en el análisis del caso y los referentes bibliográficos (García-Rubiano et al., 2022; Hernández et al., 2022; Vera Ávila et al., 2022)."
+      }
+    },
+    {
+      "h1": "Propuesta básica de mejora para el SG-SST"
+    },
+    {
+      "h2": "Objetivos de mejora y plan de acciones de intervención"
+    },
+    {
+      "p": "La propuesta de mejora se articula en seis objetivos específicos que responden a las ocho necesidades priorizadas y que se alinean con los principios del ciclo PHVA (ver Tabla 2). Las metas específicas de cada objetivo deberán ser definidas por la organización según sus líneas base históricas una vez se inicie la implementación."
+    },
+    {
+      "tabla": {
+        "columnas": [
+          "Objetivo",
+          "Acciones de intervención",
+          "Responsable",
+          "Recursos",
+          "Cronograma e indicador"
+        ],
+        "filas": [
+          [
+            "**1.** Reducir la exposición a riesgos biomecánicos",
+            "Evaluaciones ergonómicas de puestos críticos. Incorporación de ayudas mecánicas. Pausas activas y rotaciones. Capacitación en manejo seguro de cargas.",
+            "Responsable SST / Coord. de Producción",
+            "Profesional en ergonomía, equipos de levantamiento, presupuesto para adecuaciones",
+            "Meses 1-6. Indicador: % de puestos evaluados; frecuencia de reportes musculoesqueléticos; % de trabajadores capacitados."
+          ],
+          [
+            "**2.** Mejorar las condiciones de seguridad de las instalaciones",
+            "Programa de señalización. Rutinas de orden y aseo. Plan de mantenimiento preventivo. Inspecciones periódicas.",
+            "Responsable SST / Jefes de área / Coord. de Mantenimiento",
+            "Señalética, materiales, formatos de inspección, presupuesto de mantenimiento",
+            "Meses 1-12. Indicador: % de inspecciones ejecutadas; % de cumplimiento del mantenimiento; frecuencia de caídas y golpes."
+          ],
+          [
+            "**3.** Actualizar procedimientos y fortalecer la capacitación",
+            "Revisión y actualización de procedimientos. Talleres de socialización. Evaluaciones de comprensión. Organización de registros de capacitación.",
+            "Responsable SST / Líderes de proceso / RR. HH.",
+            "Tiempo del personal, aula, plataforma de formación, formatos estandarizados",
+            "Meses 1-6. Indicador: % de procedimientos actualizados; % de trabajadores evaluados; % de registros en regla."
+          ],
+          [
+            "**4.** Fortalecer el seguimiento a acciones correctivas",
+            "Implementación de herramienta de control. Capacitación a líderes. Revisión mensual del estado de las acciones. Verificación de efectividad al cierre.",
+            "Responsable SST / Líderes de área / Alta dirección",
+            "Software o formato de seguimiento, sesiones de capacitación, tiempo de reunión",
+            "Meses 1-3 implementación; seguimiento mensual. Indicador: % de acciones con responsable y fecha; % de acciones cerradas oportunamente."
+          ],
+          [
+            "**5.** Incrementar la participación de los trabajadores",
+            "Reuniones periódicas de seguridad. Campañas de comunicación de resultados. Canales de reporte de condiciones inseguras. Fortalecimiento del COPASST.",
+            "Responsable SST / COPASST / RR. HH. / Líderes",
+            "Comunicaciones internas, espacios de reunión, buzones, boletines de SST",
+            "Meses 1-12. Indicador: % de participación en actividades; número de reportes recibidos; frecuencia de reuniones del COPASST."
+          ],
+          [
+            "**6.** Establecer el sistema de indicadores del SG-SST",
+            "Definición de indicadores. Establecimiento de líneas base. Seguimiento periódico. Presentación a la alta dirección.",
+            "Responsable SST / Alta dirección",
+            "Tablero de control, planilla de gestión, tiempo de análisis",
+            "Meses 1-2 definición; seguimiento trimestral. Indicador: % de indicadores con línea base; % de indicadores medidos en el periodo."
+          ]
+        ],
+        "anchos": [
+          1700,
+          2400,
+          1600,
+          1760,
+          1900
+        ],
+        "titulo": "Plan de acciones de intervención para el SG-SST de Alimentos NutriCol S.A.S.",
+        "nota": "Elaboración propia."
+      }
+    },
+    {
+      "h2": "Indicadores de seguimiento"
+    },
+    {
+      "p": "Siguiendo la clasificación propuesta por Vera Ávila et al. (2022), los indicadores de seguimiento se organizan en tres categorías: estructura, proceso y resultado (ver Tabla 3). Las metas deberán ser definidas por la empresa según su línea base histórica."
+    },
+    {
+      "tabla": {
+        "columnas": [
+          "Indicador",
+          "Fórmula de cálculo",
+          "Tipo",
+          "Periodicidad",
+          "Responsable"
+        ],
+        "filas": [
+          [
+            "% de puestos evaluados ergonómicamente",
+            "(Puestos evaluados / Puestos críticos) × 100",
+            "Estructura",
+            "Semestral",
+            "Resp. SST"
+          ],
+          [
+            "Frecuencia de reportes musculoesqueléticos",
+            "(N.º de reportes / N.º de trabajadores expuestos) × 100",
+            "Resultado",
+            "Trimestral",
+            "Resp. SST"
+          ],
+          [
+            "% de procedimientos actualizados",
+            "(Procedimientos actualizados / Total vigentes) × 100",
+            "Estructura",
+            "Semestral",
+            "Resp. SST / Líderes"
+          ],
+          [
+            "% de inspecciones ejecutadas",
+            "(Inspecciones realizadas / Programadas) × 100",
+            "Proceso",
+            "Mensual",
+            "Resp. SST"
+          ],
+          [
+            "% de cumplimiento del mantenimiento preventivo",
+            "(Actividades ejecutadas / Programadas) × 100",
+            "Proceso",
+            "Mensual",
+            "Coord. de Mantenimiento"
+          ],
+          [
+            "% de acciones correctivas cerradas oportunamente",
+            "(Acciones cerradas en fecha / Total de acciones) × 100",
+            "Proceso",
+            "Mensual",
+            "Resp. SST"
+          ],
+          [
+            "% de participación en actividades preventivas",
+            "(Participantes / Convocados) × 100",
+            "Resultado",
+            "Trimestral",
+            "Resp. SST / COPASST"
+          ],
+          [
+            "Frecuencia de accidentalidad (IFAT)",
+            "(N.º de accidentes × 1.000.000) / H-H trabajadas",
+            "Resultado",
+            "Trimestral",
+            "Resp. SST"
+          ]
+        ],
+        "anchos": [
+          2500,
+          3060,
+          1200,
+          1200,
+          1400
+        ],
+        "centrar": [
+          2,
+          3
+        ],
+        "titulo": "Indicadores de seguimiento para la propuesta de mejora del SG-SST",
+        "nota": "Elaboración propia con base en Vera Ávila et al. (2022). H-H = horas-hombre."
+      }
+    },
+    {
+      "h1": "Estrategias para el fortalecimiento de la cultura preventiva"
+    },
+    {
+      "p": "El fortalecimiento de la cultura preventiva es un proceso de largo aliento que requiere acciones sistemáticas orientadas a transformar las actitudes, valores y comportamientos de todos los actores de la organización frente a la seguridad y la salud en el trabajo. Hernández et al. (2022) señalan que la cultura de seguridad no se impone por directriz, sino que se construye gradualmente a través de la coherencia entre el discurso y la práctica organizacional en todos los niveles jerárquicos."
+    },
+    {
+      "h2": "Estrategia 1: Comunicación efectiva de los resultados del SG-SST"
+    },
+    {
+      "p": "Alimentos NutriCol S.A.S. debe implementar canales activos de comunicación que permitan informar a todos los trabajadores sobre los resultados del SG-SST, los hallazgos de las inspecciones, el avance en las acciones correctivas y los indicadores de desempeño del sistema. Se propone diseñar boletines informativos periódicos, utilizar carteleras en las áreas de trabajo y desarrollar reuniones breves de inicio de jornada donde los líderes compartan información relevante en SST. Esta estrategia responde directamente al hallazgo de que varios trabajadores desconocen los resultados de las evaluaciones y las medidas implementadas por la organización, según se evidencia en el caso analizado."
+    },
+    {
+      "h2": "Estrategia 2: Formación continua y desarrollo de competencias en SST"
+    },
+    {
+      "p": "La capacitación no debe limitarse a un evento anual, sino convertirse en un proceso continuo y participativo. Se recomienda desarrollar un programa de formación estructurado por niveles y áreas, que incluya los riesgos específicos de cada proceso, los procedimientos de trabajo seguro y el autocuidado. García-Rubiano et al. (2022) señalan que la formación en la gestión del talento humano es un componente esencial para la sostenibilidad organizacional. Las capacitaciones deben incluir evaluación de la comprensión y seguimiento al cambio de comportamiento en el tiempo."
+    },
+    {
+      "h2": "Estrategia 3: Liderazgo visible en seguridad"
+    },
+    {
+      "p": "Los jefes, coordinadores y supervisores deben asumir un liderazgo activo en SST, participando en las inspecciones, reportando condiciones inseguras, comunicando su compromiso con la prevención y reconociendo públicamente las conductas seguras de sus equipos. El liderazgo visible genera confianza y modela el comportamiento de los trabajadores frente a la seguridad. Para ello, se recomienda incluir la gestión en SST como componente formal de las funciones y de la evaluación de desempeño de los líderes de proceso (Hernández et al., 2022)."
+    },
+    {
+      "h2": "Estrategia 4: Participación activa del COPASST y empoderamiento de los trabajadores"
+    },
+    {
+      "p": "El Comité Paritario de Seguridad y Salud en el Trabajo (COPASST) debe fortalecerse como espacio de representación, diálogo y participación. Se recomienda que el COPASST lidere campañas preventivas, espacios de reporte de condiciones inseguras y actividades de análisis de incidentes con la participación de los trabajadores afectados. Adicionalmente, se propone conformar brigadas de seguridad en cada área, involucrando a trabajadores como gestores de la prevención en su entorno inmediato."
+    },
+    {
+      "h2": "Estrategia 5: Reconocimiento de conductas seguras"
+    },
+    {
+      "p": "La empresa debe diseñar mecanismos de reconocimiento que identifiquen y valoren los comportamientos seguros, el reporte de condiciones inseguras y la participación activa en las actividades de SST. Este reconocimiento puede ser simbólico (menciones en comunicaciones internas, certificados de participación) o estar vinculado a beneficios adicionales definidos por la empresa. La generación de ambientes donde la conducta segura se percibe como valorada contribuye a consolidar hábitos de prevención en la cultura organizacional (García-Rubiano et al., 2022)."
+    },
+    {
+      "h2": "Estrategia 6: Aprendizaje a partir de incidentes y eventos de seguridad"
+    },
+    {
+      "p": "La organización debe transformar cada incidente o accidente en una oportunidad de aprendizaje colectivo. Se propone implementar una metodología participativa de investigación de incidentes que identifique las causas básicas e inmediatas y socialice las lecciones aprendidas con todas las áreas de la empresa. Esta práctica fortalece la memoria organizacional en SST y contribuye a que los errores no se repitan, consolidando progresivamente una cultura de prevención basada en el aprendizaje y la participación de todos (Hernández et al., 2022)."
+    },
+    {
+      "h1": "Conclusiones"
+    },
+    {
+      "p": "El análisis del caso de Alimentos NutriCol S.A.S. permitió identificar ocho oportunidades de mejora en el SG-SST: molestias musculoesqueléticas por riesgos biomecánicos, accidentalidad por caídas y golpes, procedimientos desactualizados, inconsistencias en registros de capacitación, deficiencias en señalización y orden, debilidades en mantenimiento preventivo, falta de seguimiento a acciones correctivas y baja participación de los trabajadores. Estas situaciones no son problemas aislados, sino expresiones de un sistema que necesita fortalecer su ciclo de mejora continua en todos sus componentes."
+    },
+    {
+      "p": "La propuesta de mejora diseñada integra seis objetivos específicos, un plan de acciones con responsables y recursos definidos, y un sistema de indicadores de seguimiento articulado con la clasificación de indicadores de estructura, proceso y resultado propuesta por Vera Ávila et al. (2022). Esta articulación garantiza que las acciones propuestas sean medibles, verificables y coherentes con las necesidades priorizadas en la empresa."
+    },
+    {
+      "p": "Los indicadores de seguimiento propuestos abarcan las tres dimensiones clave del desempeño del SG-SST, lo que permite evaluar tanto la implementación de las acciones como su impacto sobre las condiciones laborales y la accidentalidad. Las fórmulas de cálculo definidas facilitan la medición periódica y la toma de decisiones basada en evidencia, tal como lo exige un enfoque sistemático de mejoramiento continuo."
+    },
+    {
+      "p": "El fortalecimiento de la cultura preventiva emerge como el eje transversal de la propuesta. Hernández et al. (2022) concluyen que la cultura de seguridad es el soporte que da sostenibilidad a las demás acciones del sistema; sin el compromiso de los trabajadores, los líderes y la alta dirección de NutriCol, ningún procedimiento o herramienta será suficiente para garantizar la efectividad del SG-SST en el mediano y largo plazo."
+    },
+    {
+      "p": "Finalmente, la implementación exitosa de esta propuesta requiere el compromiso de la alta dirección, la asignación de recursos suficientes y el involucramiento de todos los trabajadores como actores fundamentales de la gestión preventiva. La propuesta debe concebirse como el inicio de un ciclo de mejora continua orientado a fortalecer progresivamente el SG-SST y el bienestar de los 450 trabajadores de Alimentos NutriCol S.A.S."
+    },
+    {
+      "referencias": [
+        "García-Rubiano, M., Gómez-Rada, C. A., Ferro-Vásquez, J., Quintana-Moreno, I. P. y Manrique-Torres, A. M. (2022). *Retos y oportunidades para la gestión del talento humano en las organizaciones: Riesgos psicosociales*. Universidad Católica de Colombia. https://repository.ucatolica.edu.co/server/api/core/bitstreams/e6bf55e0-eecc-43fa-a95a-5e19a5e27b81/content",
+        "Hernández, Y. G., Daza-Ríos, C. T. y Torres, W. E. R. (2022). Cultura organizacional y cultura de seguridad: Una revisión de la literatura. *Revista Colombiana de Salud Ocupacional, 12*(2), 66–76. https://dialnet.unirioja.es/servlet/articulo?codigo=8994010",
+        "Vera Ávila, C. A., Rodríguez Rojas, Y. L. y Hernández Cruz, H. W. (2022). Medición del desempeño del sistema de gestión de seguridad y salud en el trabajo: Revisión sistemática de literatura. *Revista CEA, 8*(18), 1–25. https://doi.org/10.22430/24223182.2052"
+      ]
+    }
+  ]
+}

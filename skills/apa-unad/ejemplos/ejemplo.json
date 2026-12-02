@@ -1,0 +1,68 @@
+{
+  "salida": "Ejemplo_Trabajo_APA_UNAD.docx",
+  "config": { "fuente": "Times New Roman", "bandas_unad": true, "color_tablas": true, "indice": true },
+  "portada": {
+    "titulo": "Tarea 2 - Fase 2: Variables, Constantes y Estructuras de Control",
+    "autores": ["Nombre Apellido Estudiante"],
+    "escuela": "Escuela de Ciencias Básicas, Tecnología e Ingeniería (ECBTI)",
+    "universidad": "Universidad Nacional Abierta y a Distancia (UNAD)",
+    "programa": "Ingeniería Industrial",
+    "curso": "Fundamentos de Programación",
+    "curso_codigo": "213022",
+    "grupo": "213022A_2201",
+    "tutor": "Nombre del Tutor",
+    "ciudad": "Bogotá",
+    "fecha": "Marzo de 2026"
+  },
+  "bloques": [
+    { "h1": "Introducción" },
+    "Este documento muestra todos los bloques disponibles en la skill. Las citas siguen APA 7 (Autor, año) y se usan *cursivas* o **negritas** con la sintaxis de Markdown.",
+    { "h1": "Objetivos" },
+    { "h2": "Objetivo general" },
+    "Aplicar las estructuras de control de un lenguaje de programación para resolver problemas básicos.",
+    { "h2": "Objetivos específicos" },
+    { "numerada": ["Identificar los tipos de variables y constantes.", "Implementar estructuras condicionales y repetitivas.", "Documentar los algoritmos según buenas prácticas."] },
+    { "h1": "Desarrollo" },
+    { "h2": "Conceptos básicos" },
+    { "h3": "Variables y constantes" },
+    "Una variable almacena un valor que puede cambiar durante la ejecución; una constante no cambia (Joyanes Aguilar, 2020).",
+    { "lista": ["Enteras (int)", "Reales (float)", "Cadenas (string)", "Lógicas (bool)"] },
+    { "h4": "Ámbito de las variables" },
+    "Texto del nivel 4. En APA este título va en negrita, con sangría y termina en punto.",
+    { "h5": "Variables globales" },
+    "Texto del nivel 5. En APA va en negrita cursiva, con sangría y termina en punto.",
+    { "h3": "Cita textual larga" },
+    "Cuando una cita tiene 40 palabras o más, se presenta en bloque, sin comillas y con sangría:",
+    { "cita_bloque": "La programación estructurada se basa en tres estructuras de control: secuencia, selección e iteración. Con ellas es posible escribir cualquier algoritmo sin recurrir a saltos incondicionales, lo que mejora la legibilidad y el mantenimiento del código. (Joyanes Aguilar, 2020, p. 112)" },
+    { "h2": "Resultados" },
+    "La Tabla 1 resume las estructuras de control y la Figura 1 muestra un ejemplo de gráfico.",
+    { "tabla": {
+      "titulo": "Estructuras de control y su uso",
+      "columnas": ["Estructura", "Tipo", "Uso típico", "Complejidad"],
+      "anchos": [2, 1.5, 4, 1.3],
+      "filas": [
+        ["if / else", "Selección", "Tomar decisiones según una condición", "Baja"],
+        ["switch", "Selección", "Elegir entre varias opciones", "Media"],
+        ["for", "Repetición", "Recorrer un rango conocido", "Media"],
+        ["while", "Repetición", "Repetir mientras se cumpla una condición", "Alta"]
+      ],
+      "semaforo": "Complejidad",
+      "centrar": ["Tipo"],
+      "nota": "Elaboración propia con base en Joyanes Aguilar (2020)."
+    } },
+    { "figura": {
+      "imagen": "figura_ejemplo.png",
+      "titulo": "Accidentes reportados por año",
+      "ancho_pulgadas": 5.5,
+      "nota": "Datos ficticios con fines ilustrativos. Elaboración propia."
+    } },
+    { "h1": "Conclusiones" },
+    "Las estructuras de control permiten construir algoritmos claros y mantenibles.",
+    { "referencias": [
+      "Joyanes Aguilar, L. (2020). *Fundamentos de programación: Algoritmos, estructura de datos y objetos* (5.ª ed.). McGraw-Hill.",
+      "American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7.ª ed.). https://doi.org/10.1037/0000165-000"
+    ] },
+    { "anexo": "Anexo A", "titulo": "Código fuente del programa" },
+    { "p": "Aquí va el contenido del anexo.", "sinSangria": true }
+  ]
+}
